@@ -1,0 +1,84 @@
+{
+  "dataset_name": "Password Weakness and Level Dataset (PWLDS)",
+  "dataset_version": "1.2",
+  "source_repository": "https://github.com/Infinitode/PWLDS/tree/c16f18d080e41b54da727445d0505f2c74d53f6a",
+  "huggingface_mirror": "https://huggingface.co/datasets/InfinitodeLTD/PWLDS (rev 25057b798c9866c3705591985d7965b2b9fc2760)",
+  "downloaded_at_utc": "2026-12-05T06:16:58.027845+00:00",
+  "prepared_at_utc": "2026-12-25T07:10:43.632143+00:00",
+  "seed": 42,
+  "license_and_terms": "CC-BY-4.0 (Infinitode Pty Ltd). Publicly published benchmark dataset; contains ZERO real user passwords or leaked PII.",
+  "raw_source_checksums": {
+    "very_weak": "3b14323f788a3d2ce99a48c9fe3b555f23cb5230ab2747145cf923ff70cb8444",
+    "weak": "544e2ac5e3721b285d842770a8b4ea8760b904ce9e5653f36c08fce00372d012",
+    "average": "6b84b023d89295f3b04a577769ea71eb8a244bd35998e536aeccded270785f01",
+    "strong": "b6a59cc78e4a0bf834424757de9d739195503fb4e10c700396547e4d63949697",
+    "very_strong": "cb086d4c6a489c2473cf91353465a646ebc141aa6c85607d90bdb323b4558a0f"
+  },
+  "derived_files": {
+    "train_csv": {
+      "path": "artifacts\\train_seed_42.csv",
+      "sha256": "acf5e3447fe27ea492f44e17b914b1e14c9a59cd105cfac02273cef48b557725",
+      "row_count": 4200
+    },
+    "test_csv": {
+      "path": "artifacts\\test_seed_42.csv",
+      "sha256": "590e58bc54bc131b71eaafe6b28da24e3a979bc4a184b75b97f88e51c03b82ba",
+      "row_count": 1800
+    },
+    "hashed_test_csv": {
+      "path": "artifacts\\hashed_test_seed_42.csv",
+      "sha256": "5f8a29f8ab5f46b74631b4d25fd4dfc8ff195187f9641317946753fbf41c59b2",
+      "row_count": 1800
+    }
+  },
+  "hashed_test_scheme": {
+    "visible_to_attacker": "hashed_test_csv (user_id, salt_hex, sha256_salted, argon2id + metadata)",
+    "salt": "16 byte/người dùng, sinh tất định theo seed (tái lập được)",
+    "sha256_salted": "SHA-256(salt || password)",
+    "argon2id": "Argon2id m=19456 KiB, t=2, p=1, hash_len=32 (OWASP)",
+    "unsalted_hash_stored": false
+  },
+  "quality_statistics": {
+    "duplicate_count": 0,
+    "train_test_overlap_count": 0,
+    "null_values_count": 0,
+    "category_counts_train": {
+      "weak": 1050,
+      "average": 1050,
+      "very_weak": 840,
+      "very_strong": 630,
+      "strong": 630
+    },
+    "category_counts_test": {
+      "weak": 450,
+      "average": 450,
+      "very_weak": 360,
+      "very_strong": 270,
+      "strong": 270
+    },
+    "mean_length_test": 11.72,
+    "mean_shannon_entropy_test": 39.61,
+    "mean_pool_entropy_test": 70.25
+  },
+  "schema": [
+    "password",
+    "category",
+    "strength_level",
+    "persona_category",
+    "policy_group",
+    "length",
+    "shannon_entropy",
+    "pool_entropy",
+    "charset_size",
+    "has_lower",
+    "has_upper",
+    "has_digit",
+    "has_special",
+    "n_classes",
+    "policy_no_policy",
+    "policy_length_only_8",
+    "policy_basic_complexity",
+    "policy_full_complexity",
+    "policy_length_only_12"
+  ]
+}

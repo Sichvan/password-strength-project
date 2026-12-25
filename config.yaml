@@ -1,0 +1,47 @@
+project_name: "Bounded_Offline_Password_Strength_Evaluation"
+version: "3.0.0"
+paper_doi: "10.1093/cybsec/tyaf029"
+
+dataset:
+  name: "Password Weakness and Level Dataset (PWLDS)"
+  version: "1.2"
+  publisher: "Infinitode Pty Ltd"
+  license: "CC-BY-4.0"
+  github_repo: "https://github.com/Infinitode/PWLDS"
+  commit_sha: "c16f18d080e41b54da727445d0505f2c74d53f6a"
+  huggingface_mirror: "https://huggingface.co/datasets/InfinitodeLTD/PWLDS"
+  hf_revision: "25057b798c9866c3705591985d7965b2b9fc2760"
+  raw_dir: "data/raw"
+  raw_bytes_per_class: 1000000
+
+experiment:
+  seeds: [42, 123, 2026]
+  corpus_size_per_run: 6000
+  train_ratio: 0.70
+  budgets: [100, 500, 1000, 5000, 10000, 100000, 500000, 1000000]
+  max_candidate_pool: 1000000
+
+# Tỷ lệ lấy mẫu phân tầng từ 5 lớp gốc của PWLDS (Strength_Level 0..4),
+# ánh xạ sang các nhóm nhận thức rủi ro người tiêu dùng (DOI: 10.1093/cybsec/tyaf029)
+category_distribution:
+  very_weak: 0.20     # Level 0: Ngắn / đơn giản (Nhận thức rủi ro thấp)
+  weak: 0.25          # Level 1: Từ gốc kèm lặp ký tự, dãy phím, hậu tố số (Tuân thủ đối phó)
+  average: 0.25       # Level 2: Từ gốc kèm ký hiệu & chữ hoa (Ảo tưởng độ phức tạp)
+  strong: 0.15        # Level 3: Đa lớp ký tự phức tạp (Nhận thức cao)
+  very_strong: 0.15   # Level 4: Sinh ngẫu nhiên mật mã học secrets (Chuẩn quản lý mật khẩu)
+
+threat_model_hashrates:
+  md5_fast_gpu: 30000000000.0       # 3.0 x 10^10 H/s
+  sha256_fast_gpu: 10000000000.0    # 1.0 x 10^10 H/s
+  sha256_cpu: 500000000.0           # 5.0 x 10^8 H/s
+  bcrypt_cost12_gpu: 45000.0        # 4.5 x 10^4 H/s
+  argon2id_hardened_gpu: 15000.0    # 1.5 x 10^4 H/s
+  online_throttled: 10.0            # 10 H/s
+
+paths:
+  output_dir: "artifacts"
+  figures_dir: "artifacts/figures"
+  sandbox_dir: "artifacts/hashcat_sandbox"
+
+hashing:
+  store_argon2id: true       # Lưu thêm Argon2id (m=19456 KiB, t=2, p=1) cho tập Test (~25 ms/mk)

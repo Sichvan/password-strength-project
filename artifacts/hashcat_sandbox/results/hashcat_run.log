@@ -1,0 +1,63 @@
+hashcat (v6.2.6) starting
+
+OpenCL API (OpenCL 3.0 PoCL 5.0+debian  Linux, None+Asserts, RELOC, SPIR, LLVM 16.0.6, SLEEF, DISTRO, POCL_DEBUG) - Platform #1 [The pocl project]
+==================================================================================================================================================
+* Device #1: cpu-skylake-avx512-Intel(R) Xeon(R) Processor @ 2.10GHz, 2955/5975 MB (1024 MB allocatable), 2MCU
+
+Minimum password length supported by kernel: 0
+Maximum password length supported by kernel: 256
+Minimim salt length supported by kernel: 0
+Maximum salt length supported by kernel: 512
+
+Counting lines in artifacts/hashcat_sandbox/target_sha256_salted.hash. Please be patient...Counted lines in artifacts/hashcat_sandbox/target_sha256_salted.hashParsing Hashes: 1/1800 (0.06%)...Parsed Hashes: 1800/1800 (100.00%)Sorting hashes. Please be patient...Sorted hashesRemoving duplicate hashes. Please be patient...Removed duplicate hashesSorting salts. Please be patient...Sorted saltsComparing hashes with potfile entries. Please be patient...Compared hashes with potfile entriesGenerating bitmap tables...Generated bitmap tablesHashes: 1800 digests; 1800 unique digests, 1800 unique salts
+Bitmaps: 16 bits, 65536 entries, 0x0000ffff mask, 262144 bytes, 5/13 rotates
+Rules: 1
+
+Optimizers applied:
+* Zero-Byte
+* Early-Skip
+* Not-Iterated
+* Raw-Hash
+
+ATTENTION! Pure (unoptimized) backend kernels selected.
+Pure kernels can crack longer passwords, but drastically reduce performance.
+If you want to switch to optimized kernels, append -O to your commandline.
+See the above message to find out about the exact limits.
+
+Watchdog: Hardware monitoring interface not found on your system.
+Watchdog: Temperature abort trigger disabled.
+
+Initializing device kernels and memory. Please be patient...Initializing backend runtime for device #1. Please be patient...Initialized backend runtime for device #1Host memory required for this attack: 0 MB
+
+Initialized device kernels and memoryDictionary cache built:
+* Filename..: artifacts/hashcat_sandbox/candidate_budget.dict
+* Passwords.: 100000
+* Bytes.....: 1007992
+* Keyspace..: 100000
+* Runtime...: 0 secs
+
+Starting autotune. Please be patient...Finished autotune                                                          [s]tatus [p]ause [b]ypass [c]heckpoint [f]inish [q]uit =>                                                           Approaching final keyspace - workload adjusted.
+
+[s]tatus [p]ause [b]ypass [c]heckpoint [f]inish [q]uit =>                                                           
+Session..........: hashcat
+Status...........: Exhausted
+Hash.Mode........: 1420 (sha256($salt.$pass))
+Hash.Target......: artifacts/hashcat_sandbox/target_sha256_salted.hash
+Time.Started.....: Mon Dec  7 21:53:17 2026 (1 min, 4 secs)
+Time.Estimated...: Mon Dec  7 21:54:21 2026 (0 secs)
+Kernel.Feature...: Pure Kernel
+Guess.Base.......: File (artifacts/hashcat_sandbox/candidate_budget.dict)
+Guess.Queue......: 1/1 (100.00%)
+Speed.#1.........:  2819.9 kH/s (0.14ms) @ Accel:512 Loops:1 Thr:1 Vec:16
+Recovered........: 21/1800 (1.17%) Digests (total), 21/1800 (1.17%) Digests (new), 21/1800 (1.17%) Salts
+Remaining........: 1779 (98.83%) Digests, 1779 (98.83%) Salts
+Recovered/Time...: CUR:20,N/A,N/A AVG:19.70,N/A,N/A (Min,Hour,Day)
+Progress.........: 180000000/180000000 (100.00%)
+Rejected.........: 0/180000000 (0.00%)
+Restore.Point....: 100000/100000 (100.00%)
+Restore.Sub.#1...: Salt:1799 Amplifier:0-1 Iteration:0-1
+Candidate.Engine.: Device Generator
+Candidates.#1....: {waccessory -> aceturicusabc
+
+Started: Mon Dec  7 21:53:16 2026
+Stopped: Mon Dec  7 21:54:22 2026

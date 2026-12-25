@@ -1,0 +1,53 @@
+{
+  "dataset_name": "Password Weakness and Level Dataset (PWLDS)",
+  "version": "1.2",
+  "publisher": "Infinitode Pty Ltd",
+  "commit_sha": "c16f18d080e41b54da727445d0505f2c74d53f6a",
+  "huggingface_mirror": "https://huggingface.co/datasets/InfinitodeLTD/PWLDS (rev 25057b798c9866c3705591985d7965b2b9fc2760)",
+  "license": "CC-BY-4.0 (Creative Commons Attribution 4.0 International)",
+  "terms_of_use": "Openly published dataset for password security analysis, ML benchmarking, and academic education. Contains ZERO real user passwords or leaked PII.",
+  "downloaded_at_utc": "2026-12-05T06:16:58.027845+00:00",
+  "raw_bytes_limit_per_class": 1000000,
+  "raw_files": {
+    "very_weak": {
+      "filename": "pwlds_very_weak.csv",
+      "strength_level": 0,
+      "source_url": "https://raw.githubusercontent.com/Infinitode/PWLDS/c16f18d080e41b54da727445d0505f2c74d53f6a/pwlds_very_weak.csv",
+      "size_bytes": 999997,
+      "sha256": "3b14323f788a3d2ce99a48c9fe3b555f23cb5230ab2747145cf923ff70cb8444",
+      "unique_valid_rows": 134268
+    },
+    "weak": {
+      "filename": "pwlds_weak.csv",
+      "strength_level": 1,
+      "source_url": "https://raw.githubusercontent.com/Infinitode/PWLDS/c16f18d080e41b54da727445d0505f2c74d53f6a/pwlds_weak.csv",
+      "size_bytes": 999999,
+      "sha256": "544e2ac5e3721b285d842770a8b4ea8760b904ce9e5653f36c08fce00372d012",
+      "unique_valid_rows": 71029
+    },
+    "average": {
+      "filename": "pwlds_average.csv",
+      "strength_level": 2,
+      "source_url": "https://raw.githubusercontent.com/Infinitode/PWLDS/c16f18d080e41b54da727445d0505f2c74d53f6a/pwlds_average.csv",
+      "size_bytes": 999999,
+      "sha256": "6b84b023d89295f3b04a577769ea71eb8a244bd35998e536aeccded270785f01",
+      "unique_valid_rows": 70904
+    },
+    "strong": {
+      "filename": "pwlds_strong.csv",
+      "strength_level": 3,
+      "source_url": "https://raw.githubusercontent.com/Infinitode/PWLDS/c16f18d080e41b54da727445d0505f2c74d53f6a/pwlds_strong.csv",
+      "size_bytes": 999988,
+      "sha256": "b6a59cc78e4a0bf834424757de9d739195503fb4e10c700396547e4d63949697",
+      "unique_valid_rows": 70336
+    },
+    "very_strong": {
+      "filename": "pwlds_very_strong.csv",
+      "strength_level": 4,
+      "source_url": "https://raw.githubusercontent.com/Infinitode/PWLDS/c16f18d080e41b54da727445d0505f2c74d53f6a/pwlds_very_strong.csv",
+      "size_bytes": 999981,
+      "sha256": "cb086d4c6a489c2473cf91353465a646ebc141aa6c85607d90bdb323b4558a0f",
+      "unique_valid_rows": 35594
+    }
+  }
+}

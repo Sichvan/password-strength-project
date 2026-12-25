@@ -1,0 +1,42 @@
+{
+  "seed": 42,
+  "n_target_hashes": 1800,
+  "n_candidates": 100000,
+  "hashcat_cracked": 21,
+  "simulation_cracked": 21,
+  "both": 21,
+  "only_hashcat": 0,
+  "only_simulation": 0,
+  "rank_position_match": 21,
+  "plaintext_hash_mismatch": 0,
+  "coverage_hashcat_pct": 1.17,
+  "coverage_simulation_pct": 1.17,
+  "by_category": {
+    "average": {
+      "n": 450,
+      "hashcat": 15,
+      "simulation": 15
+    },
+    "strong": {
+      "n": 270,
+      "hashcat": 0,
+      "simulation": 0
+    },
+    "very_strong": {
+      "n": 270,
+      "hashcat": 0,
+      "simulation": 0
+    },
+    "very_weak": {
+      "n": 360,
+      "hashcat": 3,
+      "simulation": 3
+    },
+    "weak": {
+      "n": 450,
+      "hashcat": 3,
+      "simulation": 3
+    }
+  },
+  "agreement": true
+}
